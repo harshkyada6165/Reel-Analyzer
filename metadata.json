@@ -1,0 +1,6 @@
+{
+  "name": "ViralVantage: Content Strategy Lab",
+  "description": "An elite short-form content analysis tool that reverse-engineers viral videos using AI-powered frame-by-frame psychological analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["multimodal_analysis", "content_strategy"]
+}
